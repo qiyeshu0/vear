@@ -38,8 +38,8 @@
       ],
       "name": "vear-update-1.0.7-to-1.0.9.zip",
       "urls": [
-        "https://git.722331.xyz/https://raw.githubusercontent.com/qiyeshu0/vear/refs/heads/main/packages/1.0.9/vear-update-1.0.7-to-1.0.9.zip",
-        "https://gitee.com/aesculus-aesculus/vear/raw/master/packages/1.0.9/vear-update-1.0.7-to-1.0.9.zip"
+        "https://git.722331.xyz/https://raw.githubusercontent.com/qiyeshu0/vear/refs/heads/main/1.0.9/vear-update-1.0.7-to-1.0.9.zip",
+        "https://gitee.com/aesculus-aesculus/vear/raw/master/1.0.9/vear-update-1.0.7-to-1.0.9.zip"
       ],
       "size": 740009,
       "sha256": "d06128d6f3eeaaeefb9aedfd12c8b7a8f9f80e62aa8f574d1417e9fd9eb741b7",
@@ -49,5 +49,5 @@
       "fullCodeUpdate": false
     }
   ],
-  "signature": "bYHJrasaW2N9v9DhrSQAIOER0uGabptyB0dCl7Nhom1VZeajFi2Z5KfBa8hBZsOk1wxY8ckV9eQGnanWPXL2Bg=="
+  "signature": "mLfx11VSxfKNNLNBYy5I+ZBYOJJ9BhWVZjg6FwB8eggqgdUIuaIU29A4uKVCjz2SiW8qBqdEPzsxy9GAh5EeCw=="
 }
