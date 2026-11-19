@@ -1,62 +1,53 @@
 {
   "format": "vear-update-index-v2",
   "channel": "stable",
-  "version": "1.0.7",
-  "releasedAt": "2026-07-17",
-  "releaseName": "镜片管理与配镜资料升级",
-  "minimumVersion": "1.0.0",
-  "updateType": "cumulative",
+  "version": "1.0.9",
+  "releasedAt": "2026-11-19",
+  "releaseName": "客户档案组件化与微信订阅消息接入",
+  "minimumVersion": "1.0.7",
+  "updateType": "feature",
   "fullCodeUpdate": false,
   "restartRequired": true,
-  "miniprogramVersion": "1.1.4",
+  "backendVersion": "1.0.9",
+  "frontendVersion": "1.0.9",
+  "databaseVersion": 3,
+  "miniprogramVersion": "1.1.5",
   "changelog": [
-    "新增镜片管理中心和 16 项系统镜片模板，支持门店复制、新增、编辑、启停、删除与权限控制",
-    "配镜记录升级为左右眼独立镜片快照，完整保存品牌、名称、折射率、功能特点和镜架信息",
-    "管理后台客户详情、交付中心和新增配镜界面同步展示并录入左右眼镜片资料",
-    "家长端首页按需显示配镜信息卡片，配镜记录展示镜片名称、折射率和功能特点",
-    "员工端客户详情补齐镜片品牌、名称、折射率和镜架信息，新增配镜支持资料库选择与临时自定义",
-    "小程序家长端与员工端统一使用中国大陆北京时间处理日期、有效期和操作时间",
-    "更新中心增加 GitHub 代理、Gitee 备用线路及三线路通断和延时检测"
+    "客户档案页组件化重构：原 3640 行单文件拆分为 5 个标签页组件与 13 个弹窗组件，主文件降至 2105 行",
+    "客户详情入口重排：10 个平铺按钮改为 4 个主操作 + 按业务分组的「更多操作」，家长绑定码提到首位",
+    "新增「去核销」：客户详情可直接跳转核销页并预选该客户，无需回列表重新搜索",
+    "客户档案、用户管理、来访记录三处手机号默认脱敏显示，点击可展开完整号码",
+    "微信订阅消息接入正式 AppID / Secret 与三个模板，修正配镜进度的模板字段映射",
+    "新增「核销成功微信通知」开关并默认关闭，避免高频核销耗尽一次性订阅额度",
+    "新增训练次数不足微信推送：核销后按剩余次数阈值触发，同一客户当天只推送一次",
+    "订阅授权改为额度驱动：剩余额度充足时静默执行，不足时由按钮点击顺带补充",
+    "运行配置中心恢复入口，清理 10 项无消费方的配置并移除天气配置分组",
+    "侧栏图标补全：修复赠送来源图标空白，为全部二级菜单补齐图标",
+    "接口测试页在生产构建中不再注册路由，避免直接输入地址访问",
+    "首页新增「自动备份未开启」提醒并提供跳转按钮，同时清理重复的次数不足板块",
+    "系统设置中的「系统名称」更名为「后台系统名称」，与小程序名称区分",
+    "微信登录切换为正式 AppID，修复测试号无法真机调试与上传的问题",
+    "新增订阅授权引导条：登录后延迟 2 秒出现，支持「暂不」并在 3 天内不再提示",
+    "各功能按钮点击时自动补充订阅授权额度，额度充足时不再打扰",
+    "家长端订阅模板调整为核销完成 / 配镜进度 / 次数不足三类"
   ],
   "packages": [
     {
       "fromVersions": [
-        "1.0.6"
+        "1.0.7"
       ],
-      "name": "vear-update-1.0.6-to-1.0.7.zip",
+      "name": "vear-update-1.0.7-to-1.0.9.zip",
       "urls": [
-        "https://api.llqxs.cn/updates/stable/1.0.7/vear-update-1.0.6-to-1.0.7.zip",
-        "https://github.com/qiyeshu0/vear/releases/download/v1.0.7/vear-update-1.0.6-to-1.0.7.zip"
+        "https://git.722331.xyz/https://raw.githubusercontent.com/qiyeshu0/vear/refs/heads/main/packages/1.0.9/vear-update-1.0.7-to-1.0.9.zip",
+        "https://gitee.com/aesculus-aesculus/vear/raw/master/packages/1.0.9/vear-update-1.0.7-to-1.0.9.zip"
       ],
-      "size": 396176,
-      "sha256": "35f0ba614f7a4f296e36bf1e7f82edae38ed14594c76a4d044c49ac9b5c2bd19",
-      "manifestSha256": "8e050bb88afc3939de17c197ab29034fc6f80be6f34fe33a2f5d2a4bce2e0f44",
-      "changedFiles": 84,
-      "deletedFiles": 40,
+      "size": 740009,
+      "sha256": "d06128d6f3eeaaeefb9aedfd12c8b7a8f9f80e62aa8f574d1417e9fd9eb741b7",
+      "manifestSha256": "143fbb96172c8c109ce93a7f52c112be643ab95a5fef1acca03ac09b50e6b849",
+      "changedFiles": 181,
+      "deletedFiles": 45,
       "fullCodeUpdate": false
-    },
-    {
-      "fromVersions": [
-        "1.0.0",
-        "1.0.1",
-        "1.0.2",
-        "1.0.3",
-        "1.0.4",
-        "1.0.5",
-        "1.0.6"
-      ],
-      "name": "vear-update-legacy-1x-to-1.0.7.zip",
-      "urls": [
-        "https://api.llqxs.cn/updates/stable/1.0.7/vear-update-legacy-1x-to-1.0.7.zip",
-        "https://github.com/qiyeshu0/vear/releases/download/v1.0.7/vear-update-legacy-1x-to-1.0.7.zip"
-      ],
-      "size": 1380451,
-      "sha256": "f718220ca0ba1c9209ae8ca6cdd2b4e9cf1d5953cb2850e7bbed26b74d159fd5",
-      "manifestSha256": "dcd6537178b5a5eb5111b0a0d09e7750cf8dc2d5ef84b385f981e917945135d7",
-      "changedFiles": 283,
-      "deletedFiles": 0,
-      "fullCodeUpdate": true
     }
   ],
-  "signature": "NmIA7KXR+QR3zjPEe/rPpKVZGfh4QqOy9vivzbWF70pqLsWFquUFBrHNKOE0HtR+lRY1n5mN6rpZmUePbeINAw=="
+  "signature": "bYHJrasaW2N9v9DhrSQAIOER0uGabptyB0dCl7Nhom1VZeajFi2Z5KfBa8hBZsOk1wxY8ckV9eQGnanWPXL2Bg=="
 }
