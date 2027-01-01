@@ -1,0 +1,40 @@
+{
+  "format": "vear-update-index-v2",
+  "channel": "stable",
+  "version": "1.1.1",
+  "releasedAt": "2027-01-01",
+  "releaseName": "智能待办兼容性与备用线路修复",
+  "minimumVersion": "1.1.0",
+  "updateType": "fix",
+  "fullCodeUpdate": false,
+  "restartRequired": true,
+  "backendVersion": "1.1.1",
+  "frontendVersion": "1.1.0",
+  "databaseVersion": 3,
+  "miniprogramVersion": "1.3.0",
+  "changelog": [
+    "修复旧版数据库无法读取智能待办和未到店预警的问题",
+    "修复备用更新线路，保留数字签名验证和主线路",
+    "沿用 1.1.0 管理界面及小程序接口，本次无数据库变更"
+  ],
+  "packages": [
+    {
+      "fromVersions": [
+        "1.1.0"
+      ],
+      "name": "vear-update-1.1.0-to-1.1.1.zip",
+      "urls": [
+        "https://git.722331.xyz/https://raw.githubusercontent.com/qiyeshu0/vear/refs/heads/main/1.1.1/vear-update-1.1.0-to-1.1.1.zip",
+        "https://raw.githubusercontent.com/qiyeshu0/vear/refs/heads/main/1.1.1/vear-update-1.1.0-to-1.1.1.zip",
+        "https://cdn.jsdelivr.net/gh/qiyeshu0/vear@main/1.1.1/vear-update-1.1.0-to-1.1.1.zip"
+      ],
+      "size": 17642,
+      "sha256": "202f4d86b51fc81e50ddec527ab8c2fb2093f8e617f6e48ab89f5e531ebd5938",
+      "manifestSha256": "7610978d3b32304953e1bfea1bcdc3c25524d1ff2c2723bae8e84b523f664cd4",
+      "changedFiles": 4,
+      "deletedFiles": 0,
+      "fullCodeUpdate": false
+    }
+  ],
+  "signature": "we63gm3/daXjn+wVf90OpV8G4rgN0/TqswO01tTmz1uf0pzemlj1UX1pktjFihA2kTu5UTCVjc4qOkd76Ae9Cg=="
+}
